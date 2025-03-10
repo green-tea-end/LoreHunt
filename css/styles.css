@@ -1,0 +1,156 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: #282c34;
+  padding: 0 0 40px;
+}
+
+.logo_and_login {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  display: inline-flex;
+  margin: 5px 0 0 2px;
+}
+
+.img_logo {
+  height: 45px;
+  width: 45px;
+}
+
+.name_logo {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  padding: 15px 0 0 5px;
+  color: #abb2bf;
+}
+
+.menu {
+  text-align: center;
+}
+
+.menu li, .login li, .footer li {
+  display: inline;
+}
+
+.menu li {
+  padding: 0 15px 0 0;
+}
+
+.menu a {
+  font-family: "Press Start 2P", system-ui;
+  font-size: 13px;
+}
+
+.login {
+  padding: 15px 15px 15px 0;
+  color: #abb2bf;
+}
+
+.login li {
+  padding: 0 5px 0 0;
+}
+
+.login a {
+  color: #abb2bf;
+}
+
+.content {
+  flex: 1 0 auto;
+  padding: 30px 220px;
+  background: #7F889A;
+}
+
+.intro_text {
+  font-size: 2em;
+  text-align: justify;
+  text-align-last: center;
+  color: #282c34;
+  font-family: “Comic Sans MS”, “Comic Sans”, cursive;
+  margin: 0 0 20px 0;
+  line-height: 110%;
+}
+
+.bg_img {
+  width: 100%;
+  height: auto;
+  max-width: 900px; 
+}
+
+* {box-sizing: border-box;}
+form {
+  position: relative;
+  width: 200px;
+  margin: 5px 70px 10px auto;
+}
+input, button {
+  border: none;
+  outline: none;
+  border-radius: 3px;
+}
+input {
+  width: 100%;
+  height: 30px;
+  background: #ffffff;
+  padding-left: 15px;
+}
+button {
+  height: 26px;
+  width: 26px;
+  position: absolute;
+  top: 2px;
+  right: 8px;
+  background: #FFBB5C;
+  cursor: pointer;
+}
+
+a {
+	text-decoration: none;
+  font-family: “Comic Sans MS”, “Comic Sans”, cursive;
+  color: #61afef;
+}
+
+a:hover {
+  color: #FFBB5C;
+}
+
+footer {
+  flex: 0 0 auto;
+  padding: 0.5rem;
+  background: #282c34;
+  color: #abb2bf;
+  text-align: center;
+}
+
+footer p {
+  padding: 5px 0 0;
+}
+
+.footer {
+  padding: 15px 15px 0 0;
+  color: #abb2bf;
+}
+
+
+.footer li {
+  padding: 0 5px 0 0;
+}
+
+.footer {
+  color: #abb2bf;
+}
