@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Лисицына Алёна">
+  <title>LoreHunt — форум и архив игровых теорий</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-text">LoreHunt</a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Главная</a></li>
+          <li><a href="theories.html" class="nav-link">Теории</a></li>
+          <li><a href="about.html" class="nav-link">О проекте</a></li>
+        </ul>
+      </nav>
+
+      <div class="auth-links">
+        <a href="#auth-stub" class="auth-link">Вход</a>
+        <a href="#auth-stub" class="btn btn-outline btn-sm">Регистрация</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-half-bg">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-wide">
+          <p class="eyebrow">Форум и архив игровых тайн</p>
+          <h1 class="hero-title">Разбирай сюжеты, которые другие пропустили</h1>
+          <p class="hero-text">
+            Ветки обсуждений по играм, хронологии и скрытым деталям. Ищи зацепки, спорь в тредах и собирай доказательства вместе с сообществом.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-strip">
+      <div class="container">
+        <form class="search-form" action="theories.html" method="get">
+          <input type="text" class="search-input" placeholder="Найти игру или ветку..." aria-label="Поиск по теориям">
+          <button type="submit" class="btn btn-primary">Найти</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Свежие расследования</h2>
+
+          <div class="section-tools">
+            <div class="filter-badge filter-badge--static" aria-disabled="true" title="Неинтерактивный значок фильтра">
+              <span class="filter-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 6h18M7 12h10M10 18h4" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span>Фильтр: все ветки</span>
+            </div>
+            <a href="theories.html" class="section-link">Все ветки →</a>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-media">
+              <img src="../img/AHHHHH_FREDDY.jpg" alt="Кадр к ветке по Five Nights at Freddy's" class="card-img">
+            </div>
+            <span class="card-tag">Five Nights at Freddy's · Хоррор</span>
+            <h3 class="card-title">Что на самом деле означают кассеты и записи в финале?</h3>
+            <p class="card-desc">Сопоставляем даты, голоса и таймлайны разных частей — ветка на 140+ сообщений.</p>
+            <a href="theories.html#thread-fnaf" class="card-link">Открыть ветку</a>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="../img/james_sunderland.jpg" alt="Кадр к ветке по Silent Hill 2" class="card-img">
+            </div>
+            <span class="card-tag">Silent Hill 2 · Символизм</span>
+            <h3 class="card-title">Петля времени или проекция вины в городе?</h3>
+            <p class="card-desc">Разбираем повторяющиеся детали локаций, письма и концовки в основном треде.</p>
+            <a href="theories.html#thread-sh2" class="card-link">Открыть ветку</a>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="../img/загруженное.jpg" alt="Кадр к ветке по Portal 2" class="card-img">
+            </div>
+            <span class="card-tag">Portal 2 · Детали</span>
+            <h3 class="card-title">Куда ведут старые тестовые камеры Aperture?</h3>
+            <p class="card-desc">Скриншоты из заброшенных секторов, реплики и связи с ранними отчётами лаборатории.</p>
+            <a href="theories.html#thread-portal" class="card-link">Открыть ветку</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div id="auth-stub" class="stub-banner">
+      <div class="container stub-inner">
+        <span>Демо-заглушка: вход и регистрация в макете неактивны (без JS).</span>
+        <a href="index.html" class="stub-close">Закрыть</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <nav aria-label="Ссылки в подвале">
+        <ul class="footer-links">
+          <li><a href="about.html">О сайте</a></li>
+          <li><a href="about.html#rules">Правила</a></li>
+          <li><a href="mailto:hello@lorehunt.local">hello@lorehunt.local</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">© 2026 LoreHunt. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>

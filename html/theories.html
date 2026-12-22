@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Лисицына Алёна">
+  <title>Теории и ветки — LoreHunt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-text">LoreHunt</a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="theories.html" class="nav-link active">Теории</a></li>
+          <li><a href="about.html" class="nav-link">О проекте</a></li>
+        </ul>
+      </nav>
+
+      <div class="auth-links">
+        <a href="#auth-stub" class="auth-link">Вход</a>
+        <a href="#auth-stub" class="btn btn-outline btn-sm">Регистрация</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-half-bg">
+    <section class="page-head">
+      <div class="container page-head-inner">
+        <div>
+          <p class="eyebrow">Форум веток</p>
+          <h1 class="page-title">Теории и обсуждения</h1>
+          <p class="page-subtitle">Разделы по играм: гипотезы, хронологии, вырезанный контент и споры о каноне.</p>
+        </div>
+
+        <a href="#new-thread-stub" class="btn btn-muted">Новая ветка</a>
+      </div>
+    </section>
+
+    <section class="search-strip">
+      <div class="container">
+        <form class="search-form" action="theories.html" method="get">
+          <input type="text" class="search-input" placeholder="Найти игру или ветку..." aria-label="Поиск по теориям">
+          <button type="submit" class="btn btn-primary">Найти</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="forum-section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-badge filter-badge--static" aria-disabled="true" title="Неинтерактивный значок фильтра">
+            <span class="filter-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 6h18M7 12h10M10 18h4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span>Фильтр</span>
+          </div>
+
+          <div class="chip-row" aria-hidden="true">
+            <span class="chip chip--active">Все игры</span>
+            <span class="chip">Хоррор</span>
+            <span class="chip">RPG</span>
+            <span class="chip">Инди</span>
+            <span class="chip">Хронология</span>
+          </div>
+        </div>
+
+        <div class="forum-layout">
+          <div class="threads-list">
+            <article id="thread-fnaf" class="thread-card">
+              <div class="thread-media">
+                <img src="../img/ёперный_ремнант.jpg" alt="Ветка по Five Nights at Freddy's" class="thread-img">
+              </div>
+              <div class="thread-body">
+                <div class="thread-meta">
+                  <span class="card-tag">Five Nights at Freddy's</span>
+                  <span class="thread-stat">142 ответа · обновлено 2 ч назад</span>
+                </div>
+                <h2 class="card-title">Что на самом деле означают кассеты и записи в финале?</h2>
+                <p class="card-desc">Сверяем даты, интонации и отсылки к ранним мини-играм. Прикрепляйте таймкоды и скриншоты.</p>
+                <div class="thread-footer">
+                  <span class="thread-author">Автор: @archive_keeper</span>
+                  <a href="#thread-stub" class="card-link">Читать тред</a>
+                </div>
+              </div>
+            </article>
+
+            <article id="thread-sh2" class="thread-card">
+              <div class="thread-media">
+                <img src="../img/sh2_theories.jpg" alt="Ветка по Silent Hill 2" class="thread-img">
+              </div>
+              <div class="thread-body">
+                <div class="thread-meta">
+                  <span class="card-tag">Silent Hill 2</span>
+                  <span class="thread-stat">89 ответов · обновлено вчера</span>
+                </div>
+                <h2 class="card-title">Петля времени или проекция вины в городе?</h2>
+                <p class="card-desc">Сравниваем записки в отелях, отражения и различия между оригиналом и ремейком.</p>
+                <div class="thread-footer">
+                  <span class="thread-author">Автор: @fog_notes</span>
+                  <a href="#thread-stub" class="card-link">Читать тред</a>
+                </div>
+              </div>
+            </article>
+
+            <article id="thread-portal" class="thread-card">
+              <div class="thread-media">
+                <img src="../img/portal2.jpg" alt="Ветка по Portal 2" class="thread-img">
+              </div>
+              <div class="thread-body">
+                <div class="thread-meta">
+                  <span class="card-tag">Portal 2</span>
+                  <span class="thread-stat">64 ответа · 3 дня назад</span>
+                </div>
+                <h2 class="card-title">Куда ведут старые тестовые камеры Aperture?</h2>
+                <p class="card-desc">Разбор панелей, служебных надписей и возможных связей с другими проектами студии.</p>
+                <div class="thread-footer">
+                  <span class="thread-author">Автор: @chell_lab</span>
+                  <a href="#thread-stub" class="card-link">Читать тред</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="forum-sidebar">
+            <div class="panel">
+              <h2 class="panel-title">Разделы по играм</h2>
+              <ul class="board-list">
+                <li><a href="#thread-fnaf">Five Nights at Freddy's</a><span>142</span></li>
+                <li><a href="#thread-sh2">Silent Hill 2</a><span>89</span></li>
+                <li><a href="#thread-portal">Portal 2</a><span>64</span></li>
+              </ul>
+            </div>
+
+            <div id="new-thread-stub" class="panel panel--muted">
+              <h3 class="panel-title">Публикация веток</h3>
+              <p class="panel-text">В статическом макете форма создания треда отключена — это заглушка для демонстрации сценария.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div id="thread-stub" class="stub-banner">
+          <div class="container stub-inner">
+            <span>Демо-заглушка: полный просмотр треда и ответы появятся в следующей версии.</span>
+            <a href="theories.html" class="stub-close">Наверх</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="auth-stub" class="stub-banner">
+      <div class="container stub-inner">
+        <span>Демо-заглушка: вход и регистрация в макете неактивны (без JS).</span>
+        <a href="theories.html" class="stub-close">Закрыть</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <nav aria-label="Ссылки в подвале">
+        <ul class="footer-links">
+          <li><a href="about.html">О сайте</a></li>
+          <li><a href="about.html#rules">Правила</a></li>
+          <li><a href="mailto:hello@lorehunt.local">hello@lorehunt.local</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">© 2026 LoreHunt. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>
